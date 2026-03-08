@@ -1,0 +1,88 @@
+body {
+    color: #000000;
+    font-family: sans-serif;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h1,
+h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 5px;
+    color: #000000 !important;
+}
+
+.form-row .md-para {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+    margin-bottom: 20px;
+}
+
+.plain-input,
+.plain-input>div,
+.plain-input .MuiFormControl-root,
+.plain-input .MuiInputBase-root {
+    flex: 1 !important;
+    width: 100% !important;
+    max-width: none !important;
+}
+
+.plain-input input {
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+    border-radius: 0px !important;
+    padding: 10px !important;
+    font-size: 16px !important;
+    height: 45px !important;
+    box-sizing: border-box;
+    width: 100% !important;
+}
+
+.plain-btn {
+    width: 100%;
+}
+
+.plain-btn {
+    flex: 0 0 120px !important;
+}
+
+.plain-btn button {
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+    border-radius: 0px !important;
+    height: 45px !important;
+    width: 100% !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer;
+    box-shadow: none !important;
+}
+
+
+.results {
+    margin-bottom: 30px;
+    padding: 10px 0;
+    font-size: 18px;
+    color: #000000 !important;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #000000 !important;
+    padding: 8px;
+    text-align: left;
+    color: #000000 !important;
+}
